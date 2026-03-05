@@ -217,5 +217,29 @@ def main():
     plot.savefig( Visuals / "nighttime_driver_ severe_actions_piechart.png")
     plot.close()
 
+
+    collision_hour_pct = (pd.crosstab(data["hour_of_day"], data["Collisionmanner"], normalize="index") * 100)
+
+    plot.figure()
+    collision_hour_pct.plot(kind="line")
+    plot.title("CollisionManner Distribution in Tempe by Hour of Day (%)")
+    plot.xlabel("Hour of Day")
+    plot.ylabel("Percent of Severe Crashes ")
+    plot.legend(title = "CollisionManner", bbox_to_anchor=(1.05,1), loc = "upper left")
+    plot.tight_layout()
+    plot.savefig(Visuals / "collision_manner_by_percent_hour.png", bbox_inches="tight")
+    plot.close()
+
+    coliision_by_day_night = (data.groupby(["Collisionmanner", "day_or_night"]).size())
+    plot.figure()
+    coliision_by_day_night.plot(kind="bar")
+    plot.title("Collision Manner by Day vs Night")
+    plot.xlabel("Collision Manner")
+    plot.ylabel("# of Severe Crashes")
+    plot.tight_layout()
+
+    plot.savefig(Visuals / "collision_manner_by_night_and_day.png")
+    plot.close()
+
 if __name__ == "__main__":
     main()

@@ -17,7 +17,7 @@
 **Longitude**Geographic longitude coordinate of the crash location in degrees
 
 
-**DateTime** TimeStamp when crash occured in Arizona local time
+**DateTime** TimeStamp when crash occurred in Arizona local time
 
 **hour_of_day** the hour of the day that the crash took place
 
@@ -71,10 +71,10 @@ This quote is the objective of this project, but it takes it a step further and 
 This project also aimed to take into account an important factor affecting crash risk is the time of day along with the lighting conditions. Nigh time driving
 increases risk of crash as visibility is reduced and drivers may have a delayed reaction time seeing other vehicles, hazards etc.
 Even when although streetlights can aid visibility , darkness still plays a role for drivers to make quick decisions that wouldn't pose a problem if it was daytime. 
-The National Highway Traffic Safety Administration demonstrates that " studies have shown that crashes occuring at night often have higher injury severity  compared to crashes during daylight."
+The National Highway Traffic Safety Administration demonstrates that " studies have shown that crashes occurring at night often have higher injury severity  compared to crashes during daylight."
 
 The City of Tempe collects detailed crash data to better understand trends and patterns of driver crashes. By deeply analyzing crash location, time of day, characteristics of the road, and driver actions,
-The City can identify high risk areas and work to improve road safety though actions such as better traffic control, road design, speedbumps, adding more speed cameras and punishing speeders with heavy fines.
+The City can identify high risk areas and work to improve road safety though actions such as better traffic control, road design, speed bumps, adding more speed cameras and punishing speeders with heavy fines.
 
 Sources: 
 https://highways.dot.gov/safety/intersection-safety/about
@@ -102,7 +102,7 @@ In all, this dataset provides a look into how severe crashes occur in cities suc
 ### Transformation 3
 **Description:** The DateTime format was converted into a datetime format using pandas, a new variable (called hour_of_day) was created by extracting the hour value from the crash time
 
-**Soundness Justification:** Extracting the hour led to creating my visual (crashesByHour) to capture the amount of crashes that occured during the day. This transformation created a useful feature for analyzing time of day crash patterns.
+**Soundness Justification:** Extracting the hour led to creating my visual (crashesByHour) to capture the amount of crashes that occurred during the day. This transformation created a useful feature for analyzing time of day crash patterns.
 
 
 
@@ -137,7 +137,7 @@ locations where crashes occur more frequently, and lightly shaded areas occur le
 
 ### Visual 5![crashesByHour.png](visuals/crashesByHour.png)
 **Analysis:** This visual shows the number of severe crashes throughout hours of the day. According to the visual, Crashes 
-are more frequent during the morning rush (7-8am) and the number of accidents increses every hour after 9am until 5pm where it climaxes. After 5 the count decreases.
+are more frequent during the morning rush (7-8am) and the number of accidents increases every hour after 9am until 5pm where it climaxes. After 5 the count decreases.
 The pattern suggests higher traffic volume and rush hours contributes to more cars on the road leading to more driver interactions that may lead to accidents.
 
 ### Visual 6![driver_actions_piechart.png](visuals/driver_actions_piechart.png)
@@ -162,10 +162,19 @@ and at intersections not part of an interchange. This visual shows that at night
 
 
 ### Visual 10![Spatial_Distribution_crash_locations.png](visuals/Spatial_Distribution_crash_locations.png)
-**Analysis:** This visual shows the spatial distribution of crashes in tempe seperated by color of night and day. It uses Longitude and Latitude to pinpoint the accident
-. The crashes appear clustered around high volume streets and intersections. Both daytime and nightime crashes follow a almost similar spatial pattern, showing that the streets no matter what time 
+**Analysis:** This visual shows the spatial distribution of crashes in Tempe separated by color of night and day. It uses Longitude and Latitude to pinpoint the accident
+. The crashes appear clustered around high volume streets and intersections. Both daytime and nighttime crashes follow an almost similar spatial pattern, showing that the streets no matter what time 
 experience higher crashes. 
 
 ### Visual 11![street_crashes_by_street.png](visuals/street_crashes_by_street.png)
-**Analysis:** This Visual analyzes the night time accidents by streets. University Dr, Baseline Rd, Broadway Rd show the highest counts 
+**Analysis:** This Visual analyzes the nighttime accidents by streets. University Dr, Baseline Rd, Broadway Rd show the highest counts 
 of accidents during the night. This suggests the roads are more frequently used and with more traffic comes more driver interactions that lead to accidents.
+
+### Visual 12!![collision_manner_by_night_and_day.png](visuals/collision_manner_by_night_and_day.png)
+**Analysis:**
+This visualization compares the amount of severe crashes by collision type during day and night. A trend that is noticed 
+is that left turn and rear ended collision appear most often in both night and day. This shows that lighting doesn't play a factor regardless of 
+driving conflicts, especially intersections. 
+### Visual 13![collision_manner_by_percent_hour.png](visuals/collision_manner_by_percent_hour.png)
+**Analysis:** This visualization shows how the percentage of different collision types changes throughout the day. As seen in last visual
+Angle crashes and left turn crashes make up a significant portion of severe crashes. This shows us that turning movements and intersection conflicts are the most frequent cause of severe crashes
