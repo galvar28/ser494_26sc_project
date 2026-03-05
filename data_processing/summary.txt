@@ -7,3 +7,20 @@ min      33.320000  -111.975000     2.000000     2.000000     0.000000
 50%      33.407360  -111.928470    28.000000    33.000000    14.000000
 75%      33.421910  -111.911190    45.000000    49.000000    17.000000
 max      33.449910  -111.877660    95.000000    93.000000    23.000000
+
+CollisionManner Counts 
+Collisionmanner
+Left Turn                                      1413
+Rear End                                       1155
+ANGLE (Front To Side)(Other Than Left Turn)    1029
+Other                                           521
+Sideswipe Same Direction                        150
+Angle - Other Than Left Turn 2                  102
+Head On                                          91
+Unknown                                          19
+Sideswipe Opposite Direction                     17
+Rear To Side                                      5
+Rear To Rear                                      3
+10                                                3
+U Turn                                            1
+Name: count, dtype: int64

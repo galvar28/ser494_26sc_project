@@ -42,6 +42,10 @@ def main():
     with open(OUT_STATS,"w") as w:
         w.write(str(summary))
 
+    with open(OUT_STATS, "a") as w:
+        w.write("\n\nCollisionManner Counts \n")
+        w.write(str(data["Collisionmanner"].value_counts()))
+
     corr = data[quantitative_columns].corr()
     with open(OUT_CORR,"w") as w:
         w.write(str(corr))
