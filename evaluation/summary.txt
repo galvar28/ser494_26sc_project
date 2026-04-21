@@ -1,0 +1,34 @@
+BASELINE MODEL
+Most common class in training data: left_turn
+BASELINE ACCURACY: 30.208333333333332%
+
+DECISION TREE MODEL RESULTS
+Decision Tree main model ACCURACY: 48.125%
+
+Decision Tree main version0 ACCURACY: 45.208333333333336%
+
+Decision Tree main version1 ACCURACY: 48.4375%
+
+Decision Tree main version2 ACCURACY: 46.770833333333336%
+
+Best Model: Decision Tree main version1
+Best Model ACCURACY: 48.4375%
+
+CLASSIFICATION REPORT FOR BEST MODEL
+              precision    recall  f1-score   support
+
+       angle       0.38      0.19      0.25       239
+   left_turn       0.52      0.65      0.58       290
+       other       0.48      0.25      0.33       186
+    rear_end       0.49      0.75      0.59       245
+
+    accuracy                           0.48       960
+   macro avg       0.47      0.46      0.44       960
+weighted avg       0.47      0.48      0.45       960
+
+
+CONFUSION MATRIX FOR BEST MODEL
+[[ 45 109  19  66]
+ [ 43 189  11  47]
+ [ 19  38  47  82]
+ [ 11  29  21 184]]
